@@ -1,0 +1,35 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "yFfYMhI24VU",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Sua IA roda sozinha? Quem te avisa quando ela erra: escada de autonomia com gatilho de cham #shorts",
+   "data": "2026-11-13",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "HZOnICu6ILI",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "5 níveis de autonomia da IA: quanto ela faz sozinha no seu trabalho?",
+   "data": "2026-11-12",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "IBnQDJF2eXw",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "",
+   "data": "",
+   "canal": "",
+   "fonte": "pagina"
+  }
+ ]
+}
